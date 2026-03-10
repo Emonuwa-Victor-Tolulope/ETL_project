@@ -1,0 +1,13 @@
+# Ignore environment file containing credentials
+.env
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folder
+venv/
+.env.*
+
